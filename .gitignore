@@ -222,3 +222,8 @@ __marimo__/
 # Allure results and reports
 allure-results/
 final-report/
+
+**/allure-results/
+**/allure-report/
+
+.vscode/
