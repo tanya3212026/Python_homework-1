@@ -10,7 +10,3 @@ class Config:
     CHAT_ID = os.getenv("YOUGILE_CHAT_ID")
     EMAIL = os.getenv("YOUGILE_EMAIL")
     PASSWORD = os.getenv("YOUGILE_PASSWORD")
-
-
-print(f"DEBUG CONFIG: TOKEN = {Config.TOKEN}")
-print(f"DEBUG CONFIG: CHAT_ID = {Config.CHAT_ID}")
