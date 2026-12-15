@@ -1,0 +1,7 @@
+pytest
+requests
+selenium
+allure-pytest
+python-dotenv
+webdriver-manager
+Faker
