@@ -94,8 +94,11 @@ def test_send_message_with_newline_ui(driver):
     with allure.step(f"Отправить сообщение с переносом: {first_line}"):
         page.send_message(f"{first_line}\n{second_line}")
 
-    with allure.step("Проверить, что сообщение появилось"):
+    with allure.step("Проверить, что первая строка появилась"):
         assert page.check_message_visible(first_line)
+
+    with allure.step("Проверить, что вторая строка тоже есть"):
+        assert page.check_message_visible(second_line)
 
 
 # --- ТЕСТ 5: Отправка с эмодзи ---
